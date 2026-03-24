@@ -1,0 +1,443 @@
+/*Bainevier Plumbers & Contrators CSS Design*/
+
+/*Reset & Base Styling*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fef7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/*Header & Navigation */
+header {
+    background: linear-gradient(135deg, #0a5ea8, 063970);
+    color: #fff;
+    padding: 25px 40px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: 600;
+    transition: color 0.3 ease;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+/* Container */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* Hero Section */
+.hero {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px; 25px rgba(0,0,0,0.08);
+}
+
+.hero h2 {
+    color: #0a5ea8;
+    margin-bottom: 15px;
+}
+
+/* Section Heading */
+h2,h3 {
+    color: #0a5ea8;
+    margin-bottom: 15px;
+}
+
+/* Services List */
+ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+ul li {
+    background: #eef4fb;
+    margin-bottom: 12px;
+    padding: 15px 20px;
+    border-left: 6px solid #0a5ea8;
+    border-radius: 6px;
+    font-weight: 500;   
+}
+
+/* Forms */
+form {
+    margin-top: 20px;
+}
+
+label {
+    font-weight: 600;
+    margin-top: 15px;
+    display: block;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #0a5ea8;
+    box-shadow: 0 0 0 2px rgba(10,94,168,0.2);
+
+}
+
+button {
+    margin-top: 25px;
+    background: linear-gradient(135deg, #08e716, #068414);
+    color: #fff;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: trasnform 0.3s ease, box-shadow 0.3 ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px #56c50c33;
+}
+
+/* Footer */
+footer {
+    background: #021f3f;
+    color: #ccc;
+    text-align: center;
+    padding: 25px;
+    margin-top: 70px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+footer a {
+    font-size: 17px;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width:768px) {
+    header {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 10px;
+    }
+
+    .hero {
+        padding: 30px;
+    }
+}
+
+
+.services-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3 ease, box-shadow 0.3 ease;
+}
+
+.card  img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 15px 20px 5px;
+    color: #0a5ea8;
+}
+
+.card p {
+    padding: 0 20px 20px;
+    font-size: 15px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 45px rgba(0,0,0,0.15);
+}
+
+/* ===== GALLERY ==== */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    transition: transform 0.3 ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* ==== BEFORE & AFTER ==== */
+.before-after {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.ba-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.ba-images img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.ba-card h3 {
+    margin-top: 15px;
+    color: #0a5ea8;
+}
+
+.ba-card p {
+    font-size: 15px;
+}
+
+/* WhatsApp Button */
+.whatsapp-btn {
+    position: fixed;
+    bottom: 25px;
+  margin-right: 25px;
+  background: #25d366; 
+  color: #fff; 
+  font-size: 26px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  width: 100px;
+  height: 40px;
+  border: none;
+  font-size: 17px;
+  display: flex;
+    border-radius: 5px;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  z-index: 999;
+}
+
+        .whatsapp-btn:hover {
+            background-color: #1ebe5d;
+        }
+
+
+.whatsapp-btn:hover {
+    transform: scale(1.1);
+}
+
+/* Hover Cards */
+.services-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1ffr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.hover-card {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0.0,0,0,.15);
+}
+
+.hover-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+.hover-card h3{
+    color: whitesmoke;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(10,94,168,0.85);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    padding: 20px;
+}
+
+.hover-card:hover .overlay {
+    opacity: 1;  
+}
+
+.overlay h3 {
+    margin-bottom: 10px;
+}
+
+/* Stats */
+.stats {
+    background: linear-gradient(135deg, #0a5ea8, #021f3f);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 60px 30px;
+    color: #fff;
+    text-align: center;
+}
+
+.stat-card h2 {
+    font-size: 36px;
+    color: #ffcc00;
+}
+
+/* Testimonials */
+.testimonials {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.testimonial-card h4 {
+    margin-top: 15px;
+    color: #0a5ea8;
+}
+
+/* Quote Form */
+.quote-form {
+    max-width: 600px;
+    max-width: 30px;
+}
+
+.quote-form input, .quote-form select, .quote-form textarea {
+    width: 500px;
+    padding: 14px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+} 
+
+.quote-form button {
+    width: 500%;
+    padding: 14px;
+}
+
+/* HEADER */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #0b3c5d;
+}
+
+/* LOGO AREA */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-area img {
+    height: 75px;
+    width: auto;
+    border-radius: 5px;
+}
+
+.logo-area h1 {
+    color: #fff ;
+    font-size: 10px;
+    margin: 0;
+}
+
+/* NAV LINKS */
+nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.background-Image {
+    height: 90vh;
+    background-image: url(Images/Background\ Image-1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+}
+
+
+
+@media (max-width: 768) {
+    .logo-area img {
+        height: 55px;
+    }
+
+    .logo-area h1 {
+        font-size: 18px;
+    }
+}
+
+
+
+
+
+
+
+
+

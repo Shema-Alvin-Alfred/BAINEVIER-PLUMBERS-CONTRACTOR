@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {font-family: Arial sans-serif; margin: 0; background: #f4f6f8;}
+        header { background: #0a5ea8; color: white; padding: 20px;}
+        nav a {color: white; margin-right: 15px; text-decoration: none; font-weight: bold;}
+        .container { padding: 40px;}
+        .hero { background: white; padding: 30px; border-radius: 8px;}
+        footer { background: #222; color: #ccc; text-align: center; padding: 15px; margin-top: 40px;}
+   </style>
+    <link rel="stylesheet" href="styles.css">
+  
+</head>
+<script>
+    function sendWhatsApp() {
+        var name = 
+        document.getElementById('name').value;
+        var phone =
+        document.getElementById('phone').value;
+        var services = 
+        document.getElementById('service').value;
+        var message = 
+        document.getElementById('message').value;
+        var url = 
+        "https://wa.me/256702714729?text="
+        + "Name: " + name + "%0A"
+        + "Phone: " + phone + "%0A"
+        + "Service: " + service + "%0A"
+        + "Details: " + message;
+
+        window.open(url, '_blank');
+  }
+</script>
+
+  
+<body>
+    <header class="main-header">
+
+       <div class="logo-area">
+        <img src="Images/Logo-2.jpg" alt="Bainevier Plumbers & Contactors">
+        </div>   
+        <h1>Contact Us</h1>
+         <nav>
+            <a href="index.html">Home</a>
+            <a href="about us.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="contact us.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <section class="container">
+            <h2>Request a Free Quote</h2>
+            <p>Fill in the form and we will contact you shortly.</p>
+
+            <form class="quote-form" onsubmit="sendWhatsApp(); return false;">
+                <input type="text" id="name" placeholder="Full Name" required>
+                 <input type="date" id="date" required>
+                <input type="tel" id="Phone" placeholder="Phone Number" required>
+                <select id="service" required>
+                    <option value="">Select Services</option>
+                    <option>Plumbing Services</option>
+                     <option>Tile Fixing</option>
+                      <option>Bathroom Renovation</option>
+                       <option>Kitchen Tiling</option>
+                   </select>
+                   <textarea id="message" rows="4" placeholder="Project Details"></textarea>
+                   <button type="submit">Send Message</button>
+           
+               </form>
+
+           </section>
+
+    <section class="container">
+        <h2>Our Location</h2>
+        <p>Visit or contact Bainevier Plumbers & Contractors.</p>
+
+        <div class="map-container">
+         <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d225.853525355235!2d32.47844194256295!3d0.3963875752519275!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sug!4v1767522818111!5m2!1sen!2sug" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">" 
+         width="100%"
+         height="350"
+         style="border: 0; border-radius: 16px;"
+         allowfullscreen=""
+         loading="lazy">
+        </iframe>
+        </div>
+    </section>
+
+     <footer>
+      
+        <p><a href="Tel">Call Us On: <br> 0702-714-729 | 0771-180-443
+        </a></p> <br>
+          <p>&copy; 2025 Bainevier Plumbers & Contractors. All Rights Reserved.</p>
+    </footer>
+    
+</body>
+</html>
